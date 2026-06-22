@@ -84,48 +84,6 @@ img {
     letter-spacing: 0.02em;
 }
 
-/* Dropdown navigation for Marcas */
-.nav-dropdown {
-    position: relative;
-}
-
-.nav-dropbtn {
-    background: transparent;
-    border: none;
-    color: var(--color-gris);
-    font-weight: 700;
-    cursor: pointer;
-    padding: 0;
-    font-size: 1rem;
-}
-
-.nav-dropmenu {
-    position: absolute;
-    top: calc(100% + 8px);
-    left: 0;
-    min-width: 200px;
-    background: var(--color-blanco);
-    border: 1px solid rgba(44,44,44,0.08);
-    border-radius: 10px;
-    padding: 0.5rem 0;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
-    display: none;
-    z-index: 20;
-}
-
-.nav-dropmenu.open,
-.nav-dropmenu[aria-hidden="false"] {
-    display: block;
-}
-
-.nav-dropmenu a {
-    display: block;
-    padding: 0.5rem 1rem;
-    color: var(--color-gris);
-}
-
-.nav-dropmenu a:hover { background: rgba(74,144,217,0.04); }
-
 .hero {
     padding: 4rem 0 3rem;
 }
@@ -285,59 +243,57 @@ img {
 }
 
 .brands-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-.brand-card {
-    background: var(--color-blanco);
-    border: 1px solid rgba(44, 44, 44, 0.08);
-    border-radius: 20px;
-    padding: 1.5rem;
     display: grid;
-    gap: 1rem;
-    align-items: start;
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.04);
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+    justify-items: center;
+    align-items: center;
 }
 
-.brand-card h3 { margin: 0; font-size: 1.15rem; }
-.brand-logo { max-height: 68px; width: auto; object-fit: contain; }
-.brand-card details { font-size: 0.95rem; color: #4f4f4f; }
-.brand-card summary { cursor: pointer; font-weight: 700; }
-.brand-card summary::-webkit-details-marker { display: none; }
-.brand-card ul { margin: 0.75rem 0 0; padding-left: 1.1rem; color: #575757; }
-.brand-card li { margin-bottom: 0.55rem; }
-    font-size: 1.15rem;
+.brand-logo-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    cursor: pointer;
 }
 
-.brand-logo {
-    max-height: 68px;
+.brand-logo-card:hover {
+    background: rgba(74, 144, 217, 0.08);
+    transform: translateY(-4px);
+}
+
+.brand-logo-card img {
+    max-height: 80px;
     width: auto;
     object-fit: contain;
 }
 
-.brand-card details {
+.brand-logo-card p {
+    margin: 0;
     font-size: 0.95rem;
-    color: #4f4f4f;
+    font-weight: 600;
+    color: var(--color-gris);
 }
 
-.brand-card summary {
-    cursor: pointer;
-    font-weight: 700;
+.brand-logo-card ul {
     list-style: none;
-}
-
-.brand-card summary::-webkit-details-marker {
-    display: none;
-}
-
-.brand-card ul {
+    padding: 0;
     margin: 0.75rem 0 0;
-    padding-left: 1.1rem;
-    color: #575757;
+    width: 100%;
+    max-width: 220px;
+    text-align: left;
+    color: #565656;
+    font-size: 0.9rem;
+    line-height: 1.5;
 }
 
-.brand-card li {
-    margin-bottom: 0.55rem;
+.brand-logo-card li {
+    margin-bottom: 0.35rem;
 }
 
 .contact-grid {
@@ -400,7 +356,8 @@ img {
     }
 
     .brands-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 1.5rem;
     }
 
     .features-grid {
