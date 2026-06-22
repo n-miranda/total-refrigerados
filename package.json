@@ -1,0 +1,12 @@
+{
+  "name": "total-refrigerados",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web corporativo para Total Refrigerados",
+  "scripts": {
+    "start": "live-server --port=5500 --host=0.0.0.0 --open=./index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

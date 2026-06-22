@@ -1,0 +1,372 @@
+:root {
+    /* Color principal: celeste */
+    --color-primario: #4A90D9;
+    /* Color secundario: verde */
+    --color-secundario: #3A7D44;
+    /* Gris oscuro para texto */
+    --color-gris: #2C2C2C;
+    /* Gris muy claro de fondo */
+    --color-fondo: #F5F6F7;
+    /* Blanco */
+    --color-blanco: #FFFFFF;
+    /* Fuente principal (pendiente Google Fonts) */
+    --fuente-principal: "Inter", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--fuente-principal);
+    color: var(--color-gris);
+    background: var(--color-fondo);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1120px, calc(100% - 2rem));
+    margin: 0 auto;
+}
+
+.site-header {
+    background: var(--color-blanco);
+    border-bottom: 1px solid rgba(44, 44, 44, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+}
+
+.brand img {
+    display: block;
+    height: 48px;
+    width: auto;
+}
+
+.main-nav {
+    display: flex;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+}
+
+.main-nav a {
+    color: var(--color-gris);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.hero {
+    padding: 4rem 0 3rem;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: var(--color-secundario);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.8rem;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: clamp(2.4rem, 4vw, 3.8rem);
+    line-height: 1.05;
+}
+
+.hero-text {
+    max-width: 44rem;
+    margin: 1.5rem 0 2rem;
+    color: #4b4b4b;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.95rem 1.5rem;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn-primary {
+    background: var(--color-primario);
+    color: var(--color-blanco);
+}
+
+.btn-secondary {
+    background: rgba(74, 144, 217, 0.1);
+    color: var(--color-primario);
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-card {
+    width: 100%;
+    min-height: 320px;
+    padding: 2rem;
+    border-radius: 24px;
+    background: linear-gradient(180deg, rgba(74,144,217,0.16) 0%, rgba(255,255,255,0.98) 100%);
+    border: 1px solid rgba(74, 144, 217, 0.16);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    color: var(--color-gris);
+    text-align: left;
+    font-size: 1.02rem;
+    line-height: 1.8;
+}
+
+.hero-card ul {
+    padding-left: 1.2rem;
+    margin-top: 1rem;
+}
+
+.hero-card li {
+    margin-bottom: 0.75rem;
+}
+
+.section {
+    padding: 4rem 0;
+}
+
+.section-light {
+    background: var(--color-blanco);
+}
+
+.section-header {
+    margin-bottom: 2rem;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--color-secundario);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.8rem;
+    margin-bottom: 0.75rem;
+}
+
+.section-header h2 {
+    margin: 0;
+    font-size: clamp(2rem, 2.5vw, 2.7rem);
+}
+
+.features-grid,
+.brands-grid,
+.contact-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.features-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.feature-card {
+    background: var(--color-fondo);
+    border-radius: 18px;
+    padding: 1.75rem;
+    border: 1px solid rgba(44, 44, 44, 0.08);
+}
+
+.feature-card h3 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+}
+
+.feature-card p {
+    margin: 0;
+    color: #565656;
+}
+
+.brands-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.brand-card {
+    background: var(--color-blanco);
+    border: 1px solid rgba(44, 44, 44, 0.08);
+    border-radius: 20px;
+    padding: 1.5rem;
+    display: grid;
+    gap: 1rem;
+    align-items: start;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.04);
+}
+
+.brand-card h3 {
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+.brand-logo {
+    max-height: 68px;
+    width: auto;
+    object-fit: contain;
+}
+
+.brand-card details {
+    font-size: 0.95rem;
+    color: #4f4f4f;
+}
+
+.brand-card summary {
+    cursor: pointer;
+    font-weight: 700;
+    list-style: none;
+}
+
+.brand-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.brand-card ul {
+    margin: 0.75rem 0 0;
+    padding-left: 1.1rem;
+    color: #575757;
+}
+
+.brand-card li {
+    margin-bottom: 0.55rem;
+}
+
+.contact-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: start;
+}
+
+.contact-info {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.contact-info strong {
+    display: block;
+    margin-bottom: 0.35rem;
+}
+
+.contact-card {
+    display: grid;
+    gap: 1rem;
+    padding: 2rem;
+    border-radius: 22px;
+    background: var(--color-fondo);
+    border: 1px solid rgba(44, 44, 44, 0.08);
+}
+
+.contact-card label {
+    font-weight: 600;
+}
+
+.contact-card input,
+.contact-card textarea {
+    width: 100%;
+    padding: 0.95rem 1rem;
+    border: 1px solid rgba(44, 44, 44, 0.16);
+    border-radius: 14px;
+    font: inherit;
+    background: #fff;
+}
+
+.site-footer {
+    padding: 1.75rem 0;
+    background: var(--color-blanco);
+    border-top: 1px solid rgba(44, 44, 44, 0.08);
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #676767;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+    .hero-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brands-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .hero {
+        padding-top: 3rem;
+    }
+
+    .hero-card {
+        min-height: 260px;
+    }
+}
