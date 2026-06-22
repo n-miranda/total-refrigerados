@@ -15,7 +15,18 @@
             <nav class="main-nav" aria-label="Navegación principal">
                 <a href="#inicio">Inicio</a>
                 <a href="#nosotros">Nosotros</a>
-                <a href="#marcas">Marcas</a>
+                <div class="nav-dropdown">
+                    <button class="nav-dropbtn" aria-expanded="false">Marcas ▾</button>
+                    <div class="nav-dropmenu" aria-hidden="true">
+                        <a href="#marcas" data-target="brand-serenisima">Serenísima</a>
+                        <a href="#marcas" data-target="brand-piamontesa">Piamontesa</a>
+                        <a href="#marcas" data-target="brand-molinos">Molinos Río de la Plata</a>
+                        <a href="#marcas" data-target="brand-las-colonias">Las Colonias</a>
+                        <a href="#marcas" data-target="brand-georgalos">Georgalos</a>
+                        <a href="#marcas" data-target="brand-nutrifoods">Nutrifoods</a>
+                        <a href="#marcas" data-target="brand-timbo">Timbo</a>
+                    </div>
+                </div>
                 <a href="#contacto">Contacto</a>
             </nav>
         </div>
@@ -34,13 +45,21 @@
                     </div>
                 </div>
                 <div class="hero-visual">
-                    <div class="hero-card">
-                        <strong>Brindamos:</strong>
-                        <ul>
-                            <li>Atención comercial orientada al canal mayorista</li>
-                            <li>Abastecimiento con marcas reconocidas</li>
-                            <li>Logística y control de calidad en toda la entrega</li>
-                        </ul>
+                    <div class="hero-card hero-modern">
+                        <div class="hero-modern-grid">
+                            <div class="hm-item">
+                                <h4>Atención B2B</h4>
+                                <p>Gestión ágil de pedidos y soporte comercial dedicado.</p>
+                            </div>
+                            <div class="hm-item">
+                                <h4>Marcas reconocidas</h4>
+                                <p>Trabajamos con proveedores líderes del mercado.</p>
+                            </div>
+                            <div class="hm-item">
+                                <h4>Logística segura</h4>
+                                <p>Cadena de frío y entregas controladas para preservar calidad.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -76,11 +95,11 @@
                     <h2>Marcas y rubros que abastecemos</h2>
                 </div>
                 <div class="brands-grid">
-                    <article class="brand-card">
-                        <img class="brand-logo" src="assets/brands/SERENISIMA.png" alt="Logo La Serenísima">
-                        <h3>La Serenísima</h3>
+                    <article id="brand-serenisima" class="brand-card">
+                        <img class="brand-logo" src="assets/brands/SERENISIMA.png" alt="Logo Serenísima">
+                        <h3>Serenísima</h3>
                         <details>
-                            <summary>Rubros</summary>
+                            <summary>Ver marcas</summary>
                             <ul>
                                 <li>Lácteos</li>
                                 <li>Quesos y cremas</li>
@@ -88,11 +107,11 @@
                             </ul>
                         </details>
                     </article>
-                    <article class="brand-card">
-                        <img class="brand-logo" src="assets/brands/PIAMONTESA.png" alt="Logo La Piamontesa">
-                        <h3>La Piamontesa</h3>
+                    <article id="brand-piamontesa" class="brand-card">
+                        <img class="brand-logo" src="assets/brands/PIAMONTESA.png" alt="Logo Piamontesa">
+                        <h3>Piamontesa</h3>
                         <details>
-                            <summary>Rubros</summary>
+                            <summary>Ver marcas</summary>
                             <ul>
                                 <li>Charcutería</li>
                                 <li>Fiambres</li>
@@ -100,11 +119,11 @@
                             </ul>
                         </details>
                     </article>
-                    <article class="brand-card">
-                        <img class="brand-logo" src="assets/brands/MOLINOS.jpg" alt="Logo Molinos Río de la Plata">
+                    <article id="brand-molinos" class="brand-card">
+                        <img class="brand-logo" src="assets/brands/MOLINOS.jpg" alt="Logo Molinos">
                         <h3>Molinos Río de la Plata</h3>
                         <details>
-                            <summary>Rubros</summary>
+                            <summary>Ver marcas</summary>
                             <ul>
                                 <li>Harinas</li>
                                 <li>Pastas</li>
@@ -112,11 +131,11 @@
                             </ul>
                         </details>
                     </article>
-                    <article class="brand-card">
+                    <article id="brand-las-colonias" class="brand-card">
                         <img class="brand-logo" src="assets/brands/las-colonias.jpg" alt="Logo Las Colonias">
                         <h3>Las Colonias</h3>
                         <details>
-                            <summary>Rubros</summary>
+                            <summary>Ver marcas</summary>
                             <ul>
                                 <li>Postres</li>
                                 <li>Flanes y yogures</li>
@@ -124,11 +143,11 @@
                             </ul>
                         </details>
                     </article>
-                    <article class="brand-card">
+                    <article id="brand-georgalos" class="brand-card">
                         <img class="brand-logo" src="assets/brands/georgalos.jpg" alt="Logo Georgalos">
                         <h3>Georgalos</h3>
                         <details>
-                            <summary>Rubros</summary>
+                            <summary>Ver marcas</summary>
                             <ul>
                                 <li>Golosinas</li>
                                 <li>Snacks</li>
@@ -136,11 +155,11 @@
                             </ul>
                         </details>
                     </article>
-                    <article class="brand-card">
+                    <article id="brand-nutrifoods" class="brand-card">
                         <img class="brand-logo" src="assets/brands/CEREALS.jpg" alt="Logo Nutrifoods">
                         <h3>Nutrifoods</h3>
                         <details>
-                            <summary>Rubros</summary>
+                            <summary>Ver marcas</summary>
                             <ul>
                                 <li>Cereales</li>
                                 <li>Alimentos procesados</li>
@@ -148,11 +167,11 @@
                             </ul>
                         </details>
                     </article>
-                    <article class="brand-card">
+                    <article id="brand-timbo" class="brand-card">
                         <img class="brand-logo" src="assets/brands/TIMBO.png" alt="Logo Timbo">
                         <h3>Timbo</h3>
                         <details>
-                            <summary>Rubros</summary>
+                            <summary>Ver marcas</summary>
                             <ul>
                                 <li>Lácteos</li>
                                 <li>Quesos</li>
